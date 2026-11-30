@@ -4,25 +4,25 @@ Elizabethton, TN • richtillman@pm.me • 843-834-0041 • linkedin.com/in/effi
 
 ## Summary
 
-Principal Frontend Engineer (15 yrs) specializing in React/TypeScript design systems and Storybook-driven development. Founder of ForgeKit, an open-source Figma-to-React CLI + MCP suite (5,700+ npm installs). IC-to-Director experience across five 0-to-1 startups. Seeking Principal/Senior Frontend, Product Engineer, and design-systems/dev-tooling roles.
+Principal Frontend Engineer (15 yrs) specializing in React/TypeScript design systems and Storybook-driven development. Founder of ForgeKit, an open-source Figma-to-React CLI + MCP suite (12,700+ npm downloads). IC-to-Director experience across five 0-to-1 startups. Seeking Principal/Senior Frontend, Product Engineer, and design-systems/dev-tooling roles.
 
 ## Work Experience
 
 ### Senior Frontend Engineer, AI Training & Evaluations
-**Mercor / micro1 / Handshake AI** — November 2025 – June 2026
+**Independent (frontier AI labs)** — November 2025 – Present
 
 - Designed programming prompts and evaluation rubrics scoring AI output on advanced frontend tasks—React architecture, TypeScript patterns, Storybook-driven development—with measurable model-quality gains traced to prompt design.
 - Built AI-driven developer interfaces for interactive coding environments (React 19, Next.js, TanStack Start, Chakra UI, Storybook 10+, Nx), accelerating prototyping and workflow efficiency.
 - Prototyped AI-driven developer interfaces with Lovable before hardening them in React 19 / TypeScript, compressing the design-to-working-UI loop.
 - Advised engineering teams on integrating AI-assisted workflows (Claude Code, Cursor, Lovable) into production, streamlining code reviews and shortening release cycles.
 - Implemented schema for AI evaluation rubrics and React/TypeScript architecture scoring.
-- Utilized debug traces in agentic systems for Claude and OpenAI prompt and rubric checks.
+- Utilized debug traces in agentic systems for prompt and rubric checks across frontier models.
 
 ### Staff Frontend Engineer & Tech Lead → Engineering Director
-**Redesign Health** — July 2022 – May 2024
+**Redesign Health** — July 2022 – April 2024
 
 - Promoted twice to Engineering Director; managed direct reports and coordinated async delivery across three cross-functional teams (15+ members) via Jira and Slack while staying hands-on, improving alignment and keeping releases on schedule.
-- Spearheaded a 50+ component React design system in Storybook + Chromatic with a Next.js docs site—cutting dev time 30% across a 10–15 engineer org.
+- Spearheaded a 74-component React design system in Storybook + Chromatic with a Next.js docs site—cutting dev time 30% across a 10–15 engineer org.
 - Engineered 20+ TypeScript data-visualization components with custom hooks and Zustand (40% less rendering overhead) and established a Chromatic visual-regression workflow catching UI regressions pre-merge.
 - Built a proprietary onboarding methodology (Storybook + feature-based architecture + custom hooks) that trained backend engineers to production-level React in one month.
 - Devised a fixture-based mock-API strategy that unblocked a high-stakes demo under a 2-day deadline with zero integration friction while the backend built real endpoints in parallel.
@@ -38,8 +38,8 @@ Principal Frontend Engineer (15 yrs) specializing in React/TypeScript design sys
 ### Founding Frontend Engineer
 **PHC Global** — July 2021 – January 2022
 
-- Built the foundational Nx monorepo for a B2B fintech dashboard (Next.js, React, 30+ shared libraries, gRPC middleware)—40% better developer experience.
-- Refined UX across 8+ fintech workflows with responsive design, lifting NPS satisfaction 35%.
+- Built the foundational Nx monorepo for a healthtech platform (Next.js, React, 30+ shared libraries, gRPC middleware)—40% better developer experience.
+- Refined UX across 8+ workflows with responsive design, lifting NPS satisfaction 35%.
 - Cut infrastructure costs 30% and time-to-market by 8 weeks with a scalable GCP backend (gRPC, Helm, Kubernetes).
 
 ### Lead Frontend Engineer

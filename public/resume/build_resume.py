@@ -19,13 +19,13 @@ CONTACT = ("Elizabethton, TN  |  richtillman@pm.me  |  843-834-0041  |  "
            "linkedin.com/in/effinrich  |  github.com/effinrich  |  richtillman.xyz")
 SUMMARY = ("Principal Frontend Engineer (15 yrs) specializing in React/TypeScript design systems and "
            "Storybook-driven development. Founder of ForgeKit, an open-source Figma-to-React CLI + MCP "
-           "suite (5,700+ npm installs). IC-to-Director experience across five 0-to-1 startups. Seeking "
+           "suite (12,700+ npm downloads). IC-to-Director experience across five 0-to-1 startups. Seeking "
            "Principal/Senior Frontend, Product Engineer, and design-systems/dev-tooling roles.")
 
 # Each job: (title, company, dates, [bullets])
 JOBS = [
     ("Senior Frontend Engineer, AI Training & Evaluations",
-     "Mercor / micro1 / Handshake AI", "November 2025 – June 2026", [
+     "Independent (frontier AI labs)", "November 2025 – Present", [
         "Designed programming prompts and evaluation rubrics scoring AI output on advanced frontend tasks—React architecture, TypeScript patterns, Storybook-driven development—with measurable model-quality gains traced to prompt design.",
         "Built AI-driven developer interfaces for interactive coding environments (React 19, Next.js, TanStack Start, Chakra UI, Storybook 10+, Nx), accelerating prototyping and workflow efficiency.",
         "Prototyped AI-driven developer interfaces with Lovable before hardening them in React 19 / TypeScript, compressing the design-to-working-UI loop.",
@@ -34,9 +34,9 @@ JOBS = [
         "Utilized debug traces in agentic systems for Claude and OpenAI prompt and rubric checks.",
      ]),
     ("Staff Frontend Engineer & Tech Lead → Engineering Director",
-     "Redesign Health", "July 2022 – May 2024", [
+     "Redesign Health", "July 2022 – April 2024", [
         "Promoted twice to Engineering Director; managed direct reports and coordinated async delivery across three cross-functional teams (15+ members) via Jira and Slack while staying hands-on, improving alignment and keeping releases on schedule.",
-        "Spearheaded a 50+ component React design system in Storybook + Chromatic with a Next.js docs site—cutting dev time 30% across a 10–15 engineer org.",
+        "Spearheaded a 74-component React design system in Storybook + Chromatic with a Next.js docs site—cutting dev time 30% across a 10–15 engineer org.",
         "Engineered 20+ TypeScript data-visualization components with custom hooks and Zustand (40% less rendering overhead) and established a Chromatic visual-regression workflow catching UI regressions pre-merge.",
         "Built a proprietary onboarding methodology (Storybook + feature-based architecture + custom hooks) that trained backend engineers to production-level React in one month.",
         "Devised a fixture-based mock-API strategy that unblocked a high-stakes demo under a 2-day deadline with zero integration friction while the backend built real endpoints in parallel.",
@@ -50,8 +50,8 @@ JOBS = [
      ]),
     ("Founding Frontend Engineer",
      "PHC Global", "July 2021 – January 2022", [
-        "Built the foundational Nx monorepo for a B2B fintech dashboard (Next.js, React, 30+ shared libraries, gRPC middleware)—40% better developer experience.",
-        "Refined UX across 8+ fintech workflows with responsive design, lifting NPS satisfaction 35%.",
+        "Built the foundational Nx monorepo for a healthtech platform (Next.js, React, 30+ shared libraries, gRPC middleware)—40% better developer experience.",
+        "Refined UX across 8+ workflows with responsive design, lifting NPS satisfaction 35%.",
         "Cut infrastructure costs 30% and time-to-market by 8 weeks with a scalable GCP backend (gRPC, Helm, Kubernetes).",
      ]),
     ("Lead Frontend Engineer",
@@ -79,7 +79,7 @@ PROJECTS = [
         (None, "Supabase Auth/PostgREST/Realtime; RevenueCat monetization; Figma Code Connect integration."),
         (None, "90% test coverage with Jest + React Testing Library + Storybook interaction tests."),
     ]),
-    ("ForgeKit — forgekit.cloud • npmjs.com", "Open-source Figma-to-React CLI + MCP suite (5,700+ npm installs)", "June 2024 – March 2026", [
+    ("ForgeKit — forgekit.cloud • npmjs.com", "Open-source Figma-to-React CLI + MCP suite (12,700+ npm downloads)", "June 2024 – Present", [
         ("Core CLI", "TypeScript CLI scaffolding production-ready Nx monorepos with React 18, Storybook 10+, Vitest, Playwright, and GitHub Actions CI/CD; targets Chakra UI, shadcn/ui, and Tamagui across web and universal React Native; used recursively to scaffold ForgeKit itself."),
         ("Figma MCP", "MCP server extracting Figma variables and design tokens; generates typed theme configs for Chakra UI, Tailwind, and shadcn—enabling AI-driven design-to-code workflows."),
         ("Storybook MCP", "MCP server exposing Storybook metadata, argTypes, and usage patterns to AI coding agents; automates story generation, docs scaffolding, and component-testing workflows."),
