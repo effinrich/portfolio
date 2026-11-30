@@ -28,7 +28,7 @@ export const Route = createFileRoute("/")({
       {
         property: "og:description",
         content:
-          "Shipping React UI platforms, design systems, and AI developer tooling. Creator of ForgeKit MCP servers (5,703+ installs).",
+          "Shipping React UI platforms, design systems, and AI developer tooling. Creator of ForgeKit MCP servers (12,700+ npm downloads).",
       },
     ],
   }),
